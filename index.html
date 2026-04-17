@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Private Network</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="login">
+    <h1>PRIVATE NETWORK</h1>
+    <input id="username" placeholder="Enter nickname">
+    <button onclick="login()">Enter</button>
+</div>
+
+<div id="app" style="display:none;">
+    <h2>Marketplace</h2>
+
+    <textarea id="offer" placeholder="What do you want?"></textarea>
+    <textarea id="give" placeholder="What you offer?"></textarea>
+
+    <button onclick="createOffer()">Create Deal</button>
+
+    <div id="offers"></div>
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>

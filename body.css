@@ -1,0 +1,19 @@
+body {
+    background: black;
+    color: white;
+    font-family: Arial;
+    text-align: center;
+}
+
+textarea {
+    width: 80%;
+    height: 60px;
+    margin: 10px;
+}
+
+button {
+    background: gold;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+}
